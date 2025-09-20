@@ -1,0 +1,394 @@
+{
+  "United States": {
+    "currency": "USD",
+    "symbol": "$",
+    "services": {
+      "Netflix": 15.49,
+      "Spotify": 10.99,
+      "Hulu": 7.99,
+      "Disney+": 8.99,
+      "HBO Max": 14.99,
+      "Amazon Prime Video": 14.99,
+      "Apple TV+": 9.99
+    }
+  },
+  "Canada": {
+    "currency": "CAD",
+    "symbol": "C$",
+    "services": {
+      "Netflix": 16.49,
+      "Spotify": 10.99,
+      "Hulu": 9.99,
+      "Disney+": 11.99,
+      "HBO Max": 19.99,
+      "Amazon Prime Video": 9.99,
+      "Apple TV+": 12.99
+    }
+  },
+  "United Kingdom": {
+    "currency": "GBP",
+    "symbol": "£",
+    "services": {
+      "Netflix": 10.99,
+      "Spotify": 10.99,
+      "Hulu": 6.99,
+      "Disney+": 7.99,
+      "HBO Max": 13.99,
+      "Amazon Prime Video": 8.99,
+      "Apple TV+": 8.99
+    }
+  },
+  "Australia": {
+    "currency": "AUD",
+    "symbol": "A$",
+    "services": {
+      "Netflix": 16.99,
+      "Spotify": 12.99,
+      "Hulu": 12.99,
+      "Disney+": 13.99,
+      "HBO Max": 19.99,
+      "Amazon Prime Video": 6.99,
+      "Apple TV+": 9.99
+    }
+  },
+  "India": {
+    "currency": "INR",
+    "symbol": "₹",
+    "services": {
+      "Netflix": 499,
+      "Spotify": 119,
+      "Hulu": 799,
+      "Disney+": 899,
+      "HBO Max": 999,
+      "Amazon Prime Video": 299,
+      "Apple TV+": 99
+    }
+  },
+  "Germany": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 12.99,
+      "Spotify": 10.99,
+      "Hulu": 8.99,
+      "Disney+": 8.99,
+      "HBO Max": 9.99,
+      "Amazon Prime Video": 7.99,
+      "Apple TV+": 9.99
+    }
+  },
+  "France": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 13.49,
+      "Spotify": 10.99,
+      "Hulu": 8.99,
+      "Disney+": 8.99,
+      "HBO Max": 13.99,
+      "Amazon Prime Video": 6.99,
+      "Apple TV+": 9.99
+    }
+  },
+  "Argentina": {
+    "currency": "ARS",
+    "symbol": "$",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Austria": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Belgium": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Brazil": {
+    "currency": "BRL",
+    "symbol": "R$",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Bulgaria": {
+    "currency": "BGN",
+    "symbol": "лв",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Chile": {
+    "currency": "CLP",
+    "symbol": "$",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "China": {
+    "currency": "CNY",
+    "symbol": "¥",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Colombia": {
+    "currency": "COP",
+    "symbol": "$",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Croatia": {
+    "currency": "HRK",
+    "symbol": "kn",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Cyprus": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Czech Republic": {
+    "currency": "CZK",
+    "symbol": "Kč",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Denmark": {
+    "currency": "DKK",
+    "symbol": "kr",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Egypt": {
+    "currency": "EGP",
+    "symbol": "E£",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Finland": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Greece": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Hong Kong": {
+    "currency": "HKD",
+    "symbol": "HK$",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Hungary": {
+    "currency": "HUF",
+    "symbol": "Ft",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Iceland": {
+    "currency": "ISK",
+    "symbol": "kr",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Indonesia": {
+    "currency": "IDR",
+    "symbol": "Rp",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Ireland": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Italy": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Japan": {
+    "currency": "JPY",
+    "symbol": "¥",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Malaysia": {
+    "currency": "MYR",
+    "symbol": "RM",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Mexico": {
+    "currency": "MXN",
+    "symbol": "$",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Netherlands": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "New Zealand": {
+    "currency": "NZD",
+    "symbol": "NZ$",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Norway": {
+    "currency": "NOK",
+    "symbol": "kr",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Philippines": {
+    "currency": "PHP",
+    "symbol": "₱",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Poland": {
+    "currency": "PLN",
+    "symbol": "zł",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Portugal": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Romania": {
+    "currency": "RON",
+    "symbol": "lei",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Russia": {
+    "currency": "RUB",
+    "symbol": "₽",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Singapore": {
+    "currency": "SGD",
+    "symbol": "S$",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Slovakia": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "South Africa": {
+    "currency": "ZAR",
+    "symbol": "R",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "South Korea": {
+    "currency": "KRW",
+    "symbol": "₩",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Spain": {
+    "currency": "EUR",
+    "symbol": "€",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Sweden": {
+    "currency": "SEK",
+    "symbol": "kr",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Switzerland": {
+    "currency": "CHF",
+    "symbol": "CHF",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Taiwan": {
+    "currency": "TWD",
+    "symbol": "NT$",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Thailand": {
+    "currency": "THB",
+    "symbol": "฿",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "Turkey": {
+    "currency": "TRY",
+    "symbol": "₺",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  },
+  "United Arab Emirates": {
+    "currency": "AED",
+    "symbol": "د.إ",
+    "services": {
+      "Netflix": 0, "Spotify": 0, "Hulu": 0, "Disney+": 0, "HBO Max": 0, "Amazon Prime Video": 0, "Apple TV+": 0
+    }
+  }
+}

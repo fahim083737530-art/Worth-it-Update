@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Worth It Software</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+        
+        :root {
+            --background: #FDFDFD;
+            --surface: #FFFFFF;
+            --text-primary: #34495E;
+            --text-secondary: #95A5A6;
+            --accent: #2ECC71;
+            --shadow: rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            margin: 0;
+            background-color: var(--background);
+            color: var(--text-primary);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Header Styles */
+        .header {
+            background-color: var(--surface);
+            width: 100%;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px var(--shadow);
+            border-bottom: 3px solid var(--accent);
+        }
+        .header h1 {
+            margin: 0;
+            font-size: clamp(1.5rem, 2vw, 2.5rem);
+            color: var(--text-primary);
+        }
+        .header p {
+            margin: 0;
+            font-size: clamp(0.9rem, 1.2vw, 1.2rem);
+            color: var(--text-secondary);
+        }
+
+        /* Main Content Styles */
+        .main-content {
+            flex-grow: 1;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 900px;
+        }
+        #country-selector-container {
+            margin-bottom: 20px;
+        }
+        .main-container {
+            text-align: center;
+            padding: 40px;
+            background-color: var(--surface);
+            border-radius: 10px;
+            box-shadow: 0 4px 15px var(--shadow);
+            width: 100%;
+            max-width: 600px;
+        }
+        .main-container h1 {
+            color: var(--text-primary);
+            margin-bottom: 30px;
+        }
+        input, select {
+            background-color: var(--background);
+            color: var(--text-primary);
+            border: 1px solid #D1D5DB;
+            padding: 12px;
+            border-radius: 5px;
+            font-size: 1em;
+            margin: 5px;
+            width: 90%;
+            max-width: 300px;
+        }
+        button {
+            background-color: var(--accent);
+            color: var(--surface);
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.2s;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-size: 1em;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #27AE60;
+        }
+        .logo-grid {
+            margin-top: 50px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+        .logo-item {
+            cursor: pointer;
+            width: 80px;
+            height: 80px;
+            padding: 10px;
+            border-radius: 15px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            background-color: var(--background);
+            box-shadow: 0 0 10px var(--shadow);
+        }
+        .logo-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(46, 204, 113, 0.4);
+        }
+        #results {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 1.1em;
+            text-align: left;
+            background-color: var(--background);
+            border: 1px solid #D1D5DB;
+        }
+        #results h2 {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        #results p {
+            margin: 0;
+            line-height: 1.5;
+        }
+        .results-worth-it {
+            background-color: #D1FAE5;
+            border-color: #065F46;
+            color: #065F46;
+        }
+        .results-not-worth-it {
+            background-color: #FEE2E2;
+            border-color: #991B1B;
+            color: #991B1B;
+        }
+
+        /* Footer Styles */
+        .footer {
+            background-color: var(--surface);
+            color: var(--text-secondary);
+            text-align: center;
+            padding: 20px;
+            margin-top: auto;
+            box-shadow: 0 -2px 5px var(--shadow);
+            border-top: 1px solid #ECF0F1;
+            width: 100%;
+        }
+        .ad-placeholder {
+            width: 100%;
+            max-width: 728px;
+            height: 90px;
+            background-color: #e0e0e0;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Worth It</h1>
+        <p>Your guide to smart spending.</p>
+    </div>
+
+    <div class="main-content">
+        <div class="ad-placeholder">
+            [Your Google AdSense Code Goes Here]
+        </div>
+
+        <div id="country-selector-container">
+            <label for="country-selector">Select Your Country:</label><br>
+            <select id="country-selector"></select>
+        </div>
+
+        <div class="main-container">
+            <h1>Is it Worth It?</h1>
+            <p class="calculator-description">Instantly calculate the true cost of any subscription service.</p>
+            
+            <form id="roi-form">
+                <label id="cost-label" for="cost">Monthly Cost ($):</label><br>
+                <input type="number" id="cost" name="cost" required step="0.01"><br><br>
+
+                <label for="uses">How many times do you use this service per month?</label><br>
+                <input type="number" id="uses" name="uses" required><br><br>
+
+                <button type="submit">Calculate</button>
+            </form>
+
+            <div id="results"></div>
+        </div>
+
+        <div id="logo-container" class="logo-grid">
+            <img src="netflix-logo.png" data-cost="0" class="logo-item" alt="Netflix">
+            <img src="spotify-logo.png" data-cost="0" class="logo-item" alt="Spotify">
+            <img src="hulu-logo.png" data-cost="0" class="logo-item" alt="Hulu">
+            <img src="disney-logo.png" data-cost="0" class="logo-item" alt="Disney+">
+            <img src="hbo-max-logo.png" data-cost="0" class="logo-item" alt="HBO Max">
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Worth It. All rights reserved.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
